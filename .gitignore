@@ -1,0 +1,28 @@
+# === PRIVATE DATA — NEVER PUSH TO GITHUB ===
+# Real lead form exports contain parent names, emails, phones
+summer_camp_leads.csv
+school_year_leads.csv
+seeds_meta_performance.csv
+
+# Generated drafts (regenerate from sanitized data instead)
+drafts.md
+
+# === ENVIRONMENT / SECRETS ===
+# API keys should never be committed
+.env
+*.key
+secrets/
+
+# === PYTHON CRUFT ===
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# === OS / EDITOR JUNK ===
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
