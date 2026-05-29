@@ -8,10 +8,12 @@ seeds_meta_performance.csv
 drafts.md
 
 # === ENVIRONMENT / SECRETS ===
-# API keys should never be committed
+# API keys and service account credentials should never be committed
 .env
 *.key
 secrets/
+service_account.json
+*service_account*.json
 
 # === PYTHON CRUFT ===
 __pycache__/
